@@ -3,10 +3,10 @@
 
 Welcome to the official NEXARDA™ API Documentation. Here we will provide instructions on how to use and implement our API's for your own websites/services - please note this is a work in progress.
 
-# Contents
-* [boo](#lol)
+**CONTENTS:**
+* [API Endpoints (Version 3)](#api-endpoints-version-3)
   * boomer
 * boo
 
-# Endpoints (V3)
-TODO
+# API Endpoints (Version 3)
+This is the latest version of our API and is currently in open beta.
