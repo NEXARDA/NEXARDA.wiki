@@ -10,18 +10,11 @@ Welcome to the official NEXARDA™ API Documentation. Here we will provide instr
 # Getting Started
 Our APIs are RESTful JSON services and require no registration or authentication. In terms of rate limits there are no request limits applied, however if we feel our servers are being attacked or flooded by specific IPs we will block them accordingly. Unfortunately, you can not make CORS requests client-side to our APIs - this is to protect signed in users from attacks.
 
-```
-# GET /users/defunkt
-$ curl https://api.github.com/users/defunkt
+Let's start with an example request to the product search endpoint where we search for all games matching the name "Minecraft Dungeons" and fetch the current price information in the "USD" currency.
 
-> {
->   "login": "defunkt",
->   "id": 2,
->   "node_id": "MDQ6VXNlcjI=",
->   "avatar_url": "https://avatars.githubusercontent.com/u/2?v=4",
->   "gravatar_id": "",
->   "url": "https://api.github.com/users/defunkt",
->   "html_url": "https://github.com/defunkt",
->   ...
-> }
+```
+$ curl https://www.nexarda.com/api/v3/search?type=games&q=Minecraft%20Dungeons&currency=USD
+
+//We can then parse the JSON and fetch the latest price e.g. "$18.00".
+//JSON path for lowest price: "$.results.items[0].game_info.lowest_price".
 ```
