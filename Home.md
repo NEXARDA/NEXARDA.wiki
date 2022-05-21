@@ -15,7 +15,7 @@ Let's start with an example request to the product search endpoint where we sear
 If we can't find the game on the first page, we can use pagination to check other pages by adding the "?page={page}" query string. You can't modify how many results are shown on each page.
 
 ```
-$ curl [](https://www.nexarda.com/api/v3/search?type=games&q=Minecraft%20Dungeons&currency=USD)
+$ curl [https://www.nexarda.com/api/v3/search?type=games&q=Minecraft%20Dungeons&currency=USD](https://www.nexarda.com/api/v3/search?type=games&q=Minecraft%20Dungeons&currency=USD)
 
 //We can then parse the JSON and fetch the latest price e.g. "$18.00".
 //JSON path for lowest price: "$.results.items[0].game_info.lowest_price".
