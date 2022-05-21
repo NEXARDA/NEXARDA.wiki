@@ -10,7 +10,8 @@ Welcome to the official NEXARDA™ API Documentation. Here we will provide instr
 # Getting Started
 Our APIs are RESTful JSON services and require no registration or authentication. In terms of rate limits there are no request limits applied, however if we feel our servers are being attacked or flooded by specific IPs we will block them accordingly. Unfortunately, you can not make CORS requests client-side to our APIs - this is to protect signed in users from attacks.
 
-`# GET /users/defunkt
+`
+# GET /users/defunkt
 $ curl https://api.github.com/users/defunkt
 
 > {
@@ -22,4 +23,5 @@ $ curl https://api.github.com/users/defunkt
 >   "url": "https://api.github.com/users/defunkt",
 >   "html_url": "https://github.com/defunkt",
 >   ...
-> }`
+> }
+`
