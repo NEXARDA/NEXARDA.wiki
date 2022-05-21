@@ -7,5 +7,5 @@ Welcome to the official NEXARDA™ API Documentation. Here we will provide instr
 * [NEXARDA™ API v2 (Deprecated)](NEXARDA%E2%84%A2-API-v2-(Deprecated))
 * [NEXARDA™ API v3](NEXARDA%E2%84%A2-API-v3)
 
-# Usage & Rate Limits
-TODO
+# Getting Started
+Our APIs are RESTful JSON services and require no registration or authentication. In terms of rate limits there are no request limits applied, however if we feel our servers are being attacked or flooded by specific IPs we will block them accordingly. Unfortunately, you can not make CORS requests client-side to our APIs - this is to protect signed in users from attacks.
