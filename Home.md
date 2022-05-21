@@ -5,4 +5,4 @@ Welcome to the official NEXARDA™ API Documentation. Here we will provide instr
 
 **API ENDPOINTS AVAILABLE:**
 * [NEXARDA™ API v2 (Deprecated)](#l)
-* [NEXARDA™ API v3 (Latest)](#l)
+* [NEXARDA™ API v3](#l)
