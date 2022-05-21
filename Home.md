@@ -3,6 +3,6 @@
 
 Welcome to the official NEXARDA™ API Documentation. Here we will provide instructions on how to use and implement our API's for your own websites/services - please note this is a work in progress.
 
-**API ENDPOINTS AVAILABLE:**
-* [NEXARDA™ API v2 (Deprecated)](#l)
+# Contents (API Endpoints)
+* [NEXARDA™ API v2 (Deprecated)](api)
 * [NEXARDA™ API v3](#l)
