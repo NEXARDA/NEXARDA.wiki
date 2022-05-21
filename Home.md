@@ -11,4 +11,4 @@ Welcome to the official NEXARDA™ API Documentation. Here we will provide instr
 # API Endpoints (Version 3)
 This is the latest version of our API and is currently in open beta.
 
-## API Endpoints (Version 3) Search
+## Product Search
