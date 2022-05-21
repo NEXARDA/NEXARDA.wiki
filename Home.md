@@ -5,8 +5,10 @@ Welcome to the official NEXARDA™ API Documentation. Here we will provide instr
 
 **CONTENTS:**
 * [API Endpoints (Version 3)](#api-endpoints-version-3)
-  * boomer
+  * [Product Search](#api-endpoints-version-3-search)
 * boo
 
 # API Endpoints (Version 3)
 This is the latest version of our API and is currently in open beta.
+
+## API Endpoints (Version 3) Search
