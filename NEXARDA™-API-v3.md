@@ -1,6 +1,8 @@
 # Endpoints
-* Search
-* Product Details
+* [Search](#search)
+* [Product Details](#product-details)
+* [Product Prices (Offers)](#product-prices)
+* [Website Status](#website-status) (Coming Soon)
 
 # Search
 ...
