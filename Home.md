@@ -2,14 +2,6 @@
 
 Welcome to the official NEXARDA™ API Documentation. Here you will learn how to use our API endpoints and allow your web apps to take full advantage of the vast features and data we have to offer in our database of video game related content. Whether its websites, chat bots or software - you can interact with our RESTful JSON API endpoints in any programming language you wish to use!
 
-# Contents
-* [Getting Started](#getting-started)
-* [Authentication](#authentication)
-* [Rate Limits](#rate-limits)
-* [Pagination](#pagination)
-* [Examples](#examples)
-* [NEXARDA™ API v3](NEXARDA%E2%84%A2-API-v3)
-
 # Getting Started
 Our RESTful JSON API is free to use for all. With it you can obtain information about video games, franchises, studios (companies), consoles & gear, users & more! Soon, you will also have the ability to embed products on your own website without knowledge of programming languages. More info will be made available at a later date.
 
