@@ -13,13 +13,3 @@ In terms of rate limits there are no request limits applied, however if we feel 
 
 # Pagination
 Results can appear on multiple pages, so you will need to loop through each page until you find the item you want. You can use the "page" query string e.g. "?page={page}" in the URL to specify a page number. In the JSON response you will see the amount of pages returned. You cannot specify the amount of results per page, this is controlled by us and may change.
-
-# Examples
-Let's start with an example request to the product search endpoint where we search for all games matching the name "Minecraft Dungeons" and fetch the current price information in the "USD" currency. Please note there may be multiple results and more than 1 video game with that name so we should loop through each result until we find the one we're looking for (e.g. by ID #681 which is [Minecraft Dungeons](https://www.nexarda.com/games/minecraft-dungeons-(681)) by [Mojang](https://www.nexarda.com/studios/mojang-(14))).
-
-```
-$ curl https://www.nexarda.com/api/v3/search?type=games&q=Minecraft%20Dungeons&currency=USD
-
-//We can then parse the JSON and fetch the latest price e.g. "$18.00".
-//JSON path for lowest price: "$.results.items[0].game_info.lowest_price".
-```
