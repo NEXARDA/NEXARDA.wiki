@@ -1,4 +1,5 @@
 # Available Endpoints
+Here is a list of all available endpoints you can use.
 * [Website Status](#website-status)
 * [Retailers List](#retailers-list)
 * [Product Search](#product-search)
@@ -9,12 +10,56 @@
 ***
 
 ## Website Status
-To get the current website status please use this endpoint below.
+**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/status" target="_blank">https://www.nexarda.com/api/v3/status</a><br>
+**Description:** Fetches the service status of NEXARDA™.<br>
+**Example Usage:** I want to check if the website is currently accessible, the `online` value should be `true`.<br>
+**Example Response:** Please see the example provided below.
 
+```json
+{
+    "online": true,
+    "under_development": false,
+    "reason": "..."
+}
 ```
-$ curl https://www.nexarda.com/api/v3/status
 
-//We can then get the website status: "$.online" --> true.
+***
+
+## Retailers List
+**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/retailers" target="_blank">https://www.nexarda.com/api/v3/retailers</a><br>
+**Description:** Fetches the list of currently active approved NEXARDA™ retailers.<br>
+**Example Usage:** I want to get the full list of retailers, and loop through the results.<br>
+**Example Response:** Please see the example provided below.
+
+```json
+[
+    {
+        "id": 1,
+        "name": "Example Store",
+        "slug": "example-store",
+        "images": {
+            "icon": "https://imgcdn1.nexarda.com/main/static/game-stores/example-store.png",
+            "logo": "https://imgcdn1.nexarda.com/main/static/game-stores/example-store-large.png"
+        },
+        "type": "Official Store",
+        "is_official_store": true,
+        "is_affiliate": false,
+        "description": "...",
+        "css_class": "store--example-store",
+        "website": "https://www.example.com/",
+        "previous_names": ["Renamed Example Store", "Another Store Name"],
+        "founded": 2005,
+        "coupons": [
+            {
+                "code": "EXAMPLE",
+                "terms": "Save 5% on your first purchase!",
+                "discount": 5
+            },
+            ...
+        ]
+    },
+    ...
+]
 ```
 
 ## Search
