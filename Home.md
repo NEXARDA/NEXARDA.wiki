@@ -1,4 +1,3 @@
-# Introduction
 <a href="https://www.nexarda.com/"><img src="https://imgcdn1.nexarda.com/main/static/branding/logo.svg" width="420"></a>
 
 Welcome to the official NEXARDA™ API Documentation. Here you will learn how to use our API endpoints and allow your web apps to take full advantage of the vast features and data we have to offer in our database of video game related content. Whether its websites, chat bots or software - you can interact with our RESTful JSON API endpoints in any programming language you wish to use!
