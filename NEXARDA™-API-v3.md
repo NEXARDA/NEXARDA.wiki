@@ -226,3 +226,23 @@ Here is a list of query strings you can use with this endpoint:
     }
 }
 ```
+
+***
+
+## Random Product Image
+**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/random-image" target="_blank">https://www.nexarda.com/api/v3/random-image</a> — `GET`<br>
+**Endpoint Description:** Displays a random NEXARDA™ product image and redirects to a compressed version of the image.
+
+**Example Usage:** I want to display a random video game hero banner image on my website.<br>
+**Example Request:** <a href="https://www.nexarda.com/api/v3/random-image?type=game.banner" target="_blank">https://www.nexarda.com/api/v3/random-image?type=game.banner</a><br>
+**Example Response:** Please see the example provided below.
+
+<img src="https://lingtalfi.com/services/pngtext?color=ff0000&size=16&text=Note:%20This%20endpoint%20is%20currently%20not%20finished%20and%20may%20change%20in%20the%20future!"><br>
+
+```
+Location: https://www.example.com/banner.png
+```
+
+**Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
+Here is a list of query strings you can use with this endpoint:
+* `type` - Display a specific type of product image (allowed values: game.banner).
