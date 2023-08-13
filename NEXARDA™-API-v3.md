@@ -10,8 +10,9 @@ Here is a list of all available endpoints you can use.
 ***
 
 ## Website Status
-**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/status" target="_blank">https://www.nexarda.com/api/v3/status</a><br>
-**Description:** Fetches the service status of NEXARDA™.<br>
+**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/status" target="_blank">https://www.nexarda.com/api/v3/status</a> — `GET`<br>
+**Endpoint Description:** Fetches the service status of NEXARDA™.
+
 **Example Usage:** I want to check if the website is currently accessible, the `online` value should be `true`.<br>
 **Example Response:** Please see the example provided below.
 
@@ -26,8 +27,9 @@ Here is a list of all available endpoints you can use.
 ***
 
 ## Retailers List
-**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/retailers" target="_blank">https://www.nexarda.com/api/v3/retailers</a><br>
-**Description:** Fetches the list of currently active approved NEXARDA™ retailers.<br>
+**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/retailers" target="_blank">https://www.nexarda.com/api/v3/retailers</a> — `GET`<br>
+**Endpoint Description:** Fetches the list of currently active approved NEXARDA™ retailers.
+
 **Example Usage:** I want to get the full list of retailers, and loop through the results.<br>
 **Example Response:** Please see the example provided below.
 
@@ -62,15 +64,77 @@ Here is a list of all available endpoints you can use.
 ]
 ```
 
-## Search
-To search for items by search term e.g. all video games matching "call of duty" you can pass the search term to this endpoint below.
-The following types are available: games, franchises, studios, consoles, users
+***
 
-```
-$ curl https://www.nexarda.com/api/v3/search?type=games&q=call+of+duty&currency=EUR
+## Product Search
+**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/search" target="_blank">https://www.nexarda.com/api/v3/search</a> — `GET`<br>
+**Endpoint Description:** Searches NEXARDA™ for entries including video games, game studios, game franchises, website users and game consoles.
 
-//We can then loop through the results of all video games matching the search term.
+**Example Usage:** I want to search for a video game with the name "Example Game", and fetch the product ID.<br>
+**Example Request:** <a href="https://www.nexarda.com/api/v3/search?type=games&q=Example+Game" target="_blank">https://www.nexarda.com/api/v3/search?type=games&q=Example+Game</a><br>
+**Example Response:** Please see the example provided below.
+
+```json
+{
+    "success": true,
+    "message": "Showing 50 results for \"Example Game\".",
+    "results": {
+        "page": 1,
+        "pages": 39,
+        "shown": 50,
+        "total": 1948,
+        "items": [
+            {
+                "type": "Game",
+                "title": "Example Game (2008)",
+                "text": "This game is currently unavailable",
+                "slug": "/games/example-game-(2457)",
+                "image": "...",
+                "game_info": {
+                    "id": "2457",
+                    "name": "Example Game",
+                    "short_desc": "...",
+                    "release_date": 1218641841,
+                    "upcoming": false,
+                    "delisted": false,
+                    "cancelled": false,
+                    "spotlight": true,
+                    "lowest_price": 21.50,
+                    "highest_discount": 35,
+                    "developers": [708],
+                    "publishers": [1543],
+                    "platforms": [
+                        {
+                            "name": "Steam",
+                            "slug": "steam",
+                            "icon": "fab fa-steam"
+                        },
+                        ...
+                    ],
+                    "age_ratings": [
+                        {
+                            "id": "esrb-mature",
+                            "name": "ESRB Mature (17+)"
+                        },
+                        ...
+                    ]
+                }
+            },
+            ...
+        ]
+    }
+}
 ```
+
+**Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
+Here is a list of query strings you can use with this endpoint:
+* `q` - The search term e.g. "Example Game".
+* `type` - Search for a specific type of product (allowed values: games, franchises, users, consoles, summary).
+* `currency` - Show prices in a specific currency (allowed values: GBP, EUR, USD).
+* `output` - Returns the response in a specific format (allowed values: json, html).
+* `page` - Jump to a specific page number (has no effect when `type` is set to "summary").
+
+***
 
 ## Product Details
 To get details for a specific product e.g. the [Dark Souls Remastered](https://www.nexarda.com/games/dark-souls-remastered-(101)) video game by [FromSoftware](https://www.nexarda.com/studios/fromsoftware-(43)) we simply find the ID (#101) and pass it to this endpoint below.
