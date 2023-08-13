@@ -1,3 +1,5 @@
+<a href="https://www.nexarda.com/"><img src="https://imgcdn1.nexarda.com/main/static/branding/logo.svg" width="420"></a>
+
 # Available Endpoints
 Here is a list of all available endpoints you can use.
 * [Website Status](#website-status)
@@ -89,7 +91,7 @@ Here is a list of all available endpoints you can use.
                 "title": "Example Game (2008)",
                 "text": "This game is currently unavailable",
                 "slug": "/games/example-game-(2457)",
-                "image": "...",
+                "image": "https://www.example.com/cover.png",
                 "game_info": {
                     "id": "2457",
                     "name": "Example Game",
@@ -137,20 +139,90 @@ Here is a list of query strings you can use with this endpoint:
 ***
 
 ## Product Details
-To get details for a specific product e.g. the [Dark Souls Remastered](https://www.nexarda.com/games/dark-souls-remastered-(101)) video game by [FromSoftware](https://www.nexarda.com/studios/fromsoftware-(43)) we simply find the ID (#101) and pass it to this endpoint below.
+**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/product" target="_blank">https://www.nexarda.com/api/v3/product</a> — `GET`<br>
+**Endpoint Description:** Fetches NEXARDA™ product information for a specific item by ID.
 
-```
-$ curl https://www.nexarda.com/api/v3/product?type=game&id=101&currency=GBP
+**Example Usage:** I want to fetch product information for the video game [Dark Souls Remastered](https://www.nexarda.com/games/dark-souls-remastered-(101)) - the ID of this game is "101".<br>
+**Example Request:** <a href="https://www.nexarda.com/api/v3/product?type=game&id=101" target="_blank">https://www.nexarda.com/api/v3/product?type=game&id=101</a><br>
+**Example Response:** Please see the example provided below.
 
-//We can then parse the JSON and fetch the product details.
-//JSON path for game name: "$.product.name" --> "Dark Souls Remastered".
+<img src="https://lingtalfi.com/services/pngtext?color=ff0000&size=16&text=Note:%20This%20endpoint%20is%20currently%20not%20finished%20and%20may%20change%20in%20the%20future!"><br>
+
+```json
+{
+    "success": true,
+    "message": "Product found (is valid).",
+    "product": {
+        "type": "game",
+        "id": "101",
+        "name": "Dark Souls Remastered",
+        "slug": "/games/dark-souls-remastered-(101)",
+        "images": {
+            "cover": "https://www.example.com/cover.png",
+            "banner": "https://www.example.com/banner.png"
+        },
+        "release": 1593388800
+    }
+}
 ```
+
+***
 
 ## Product Prices
-To fetch all the prices (offers) of a video game use this endpoint below.
+**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/prices" target="_blank">https://www.nexarda.com/api/v3/prices</a> — `GET`<br>
+**Endpoint Description:** Fetches all stored product offers for a specific NEXARDA™ product.
 
-```
-$ curl https://www.nexarda.com/api/v3/prices?type=game&id=913&currency=USD
+**Example Usage:** I want to display all price offers for [Six Days in Fallujah](https://www.nexarda.com/games/six-days-in-fallujah-(2781)) on my website.<br>
+**Example Request:** <a href="https://www.nexarda.com/api/v3/prices?type=game&id=2781&currency=GBP" target="_blank">https://www.nexarda.com/api/v3/prices?type=game&id=2781&currency=GBP</a><br>
+**Example Response:** Please see the example provided below.
 
-//We can then loop through the list of offers by retailers to show prices directly in your web app.
+<img src="https://lingtalfi.com/services/pngtext?color=ff0000&size=16&text=Note:%20This%20endpoint%20is%20currently%20not%20finished%20and%20may%20change%20in%20the%20future!"><br>
+
+```json
+{
+    "success": true,
+    "message": "Here are the prices for \"Six Days in Fallujah\".",
+    "info": {
+        "id": 2781,
+        "name": "Six Days in Fallujah",
+        "slug": "/games/six-days-in-fallujah-(2781)",
+        "cover": "https://www.example.com/cover.png",
+        "banner": "https://www.example.com/banner.png",
+        "release": 1687392000
+    },
+    "prices": {
+        "currency": "GBP",
+        "lowest": 21.25,
+        "highest": 32.99,
+        "stores": 20,
+        "offers": 20,
+        "editions": ["Standard Edition"],
+        "regions": ["Global", "Europe"],
+        "list": [
+            {
+                "url": "https://www.nexarda.com/redirect/UFVSQ0hBU0VfTElOSyA2MDk3OA==?currency=GBP",
+                "store": {
+                    "name": "Gamivo",
+                    "image": "https://imgcdn1.nexarda.com/main/static/game-stores/gamivo.png",
+                    "type": "Marketplace",
+                    "official": false
+                },
+                "edition": "Standard Edition",
+                "edition_full": "Standard Edition FOR:WINDOWS",
+                "region": "Global",
+                "available": false,
+                "price": -99,
+                "discount": 0,
+                "coupon": {
+                    "available": false,
+                    "discount": 0,
+                    "code": "",
+                    "price_without": -99,
+                    "terms": "No information provided."
+                }
+            },
+            ...
+        ]   
+    }
+}
 ```
