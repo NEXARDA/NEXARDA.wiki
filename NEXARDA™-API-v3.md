@@ -246,3 +246,60 @@ Location: https://www.example.com/banner.png
 **Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
 Here is a list of query strings you can use with this endpoint:
 * `type` - Display a specific type of product image (allowed values: game.banner).
+
+***
+
+## Product Feed
+**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/feed" target="_blank">https://www.nexarda.com/api/v3/feed</a> — `GET`<br>
+**Endpoint Description:** Fetches a list of all products from NEXARDA™. This requires a feed API key - please <a href="https://www.nexarda.com/contact" target="_blank">contact us</a> for one.
+
+**Example Usage:** I want to get the full list of games and consoles/gear, and loop through the results.<br>
+**Example Request:** <a href="https://www.nexarda.com/api/v3/feed?key=EXAMPLE_API_KEY" target="_blank">https://www.nexarda.com/api/v3/feed?key=EXAMPLE_API_KEY</a><br>
+**Example Response:** Please see the example provided below.
+
+```json
+{
+    "success": true,
+    "message": "Feed built successfully with 2,795 products.",
+    "games": [
+        {
+            "id": 1967,
+            "name": "1080° Snowboarding",
+            "slug": "/games/1080-snowboarding-(1967)",
+            "prices": {
+                "GBP": 15,
+                "EUR": "unavailable",
+                "USD": "unavailable"
+            },
+            "discounts": {
+                "GBP": 0,
+                "EUR": 0,
+                "USD": 0
+            }
+        },
+        ...
+    ],
+    "consoles": [
+        {
+            "id": 19,
+            "name": "Nintendo Switch Lite",
+            "slug": "/consoles/nintendo-switch-lite-(19)",
+            "prices": {
+                "GBP": 165,
+                "EUR": 270.84,
+                "USD": 199.99
+            },
+            "discounts": {
+                "GBP": 0,
+                "EUR": 0,
+                "USD": 0
+            }
+        },
+        ...
+    ]
+}
+```
+
+**Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
+Here is a list of query strings you can use with this endpoint:
+* `key` - Your given feed API key.
