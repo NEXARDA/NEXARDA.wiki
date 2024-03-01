@@ -9,6 +9,8 @@ Here is a list of all available endpoints you can use.
 * [Product Prices (Offers)](#product-prices)
 * [Random Product Image](#random-product-image)
 * [Product Feed](#product-feed)
+* [User Avatar](#user-avatar)
+* [User Details](#user-details)
 
 ***
 
@@ -302,3 +304,65 @@ Here is a list of query strings you can use with this endpoint:
 **Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
 Here is a list of query strings you can use with this endpoint:
 * `key` - Your given feed API key.
+
+***
+
+## User Avatar
+**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/avatar" target="_blank">https://www.nexarda.com/api/v3/avatar</a> — `GET`<br>
+**Endpoint Description:** Get the avatar image of a NEXARDA™ user (in PNG, JPG, WEBP or GIF format).
+
+**Example Usage:** I want to get a thumbnail sized avatar of a user (64px by 64px).<br>
+**Example Request:** <a href="https://www.nexarda.com/api/v3/avatar?username=NEXARDA&size=64" target="_blank">https://www.nexarda.com/api/v3/avatar?username=NEXARDA&size=64</a><br>
+
+**Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
+Here is a list of query strings you can use with this endpoint:
+* `id` - The ID of the user e.g. "EE3DXqg2iR1GoOJ4uaWJEvbsKHtUjw8Hx6pTPAq6ea7fgR3n".
+* `username` - The username of the user e.g. "NEXARDA" (case doesnt matter).
+* `size` - The size (in pixels) of the image to return between 16 and 520 (will always be square 1:1 ratio).
+
+***
+
+## User Details
+**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/user" target="_blank">https://www.nexarda.com/api/v3/user</a> — `GET`<br>
+**Endpoint Description:** Get details of a NEXARDA™ user (e.g. followers, online status and username).
+
+**Example Usage:** I want to fetch the details of a specific user.<br>
+**Example Request:** <a href="https://www.nexarda.com/api/v3/user?username=NEXARDA" target="_blank">https://www.nexarda.com/api/v3/user?username=NEXARDA</a><br>
+**Example Response:** Please see the example provided below.
+
+```json
+{
+    "success": true,
+    "message": "Here are the details of this user.",
+    "code": "user_found",
+    "info": {
+        "id": "EE3DXqg2iR1GoOJ4uaWJEvbsKHtUjw8Hx6pTPAq6ea7fgR3n",
+        "username": "NEXARDA",
+        "custom_title": "Game more, for less!",
+        "rank": {
+            "id": "STAFF_NEXARDA",
+            "name": "NEXARDA",
+            "name_clean": "NEXARDA (Staff)",
+            "hex": "#32a0ac",
+            "staff": true,
+            "access_level": 99
+        },
+        "profile_page": "https://www.nexarda.com/users/NEXARDA",
+        "join_date": 1536697323,
+        "followers": 7,
+        "reviews_published": 0,
+        "forum_posts": 5,
+        "blog_posts_published": 0,
+        "games_in_wish_list": 0,
+        "games_in_library": 0,
+        "verified": true,
+        "suspended": false,
+        "online_status": "Offline"
+    }
+}
+```
+
+**Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
+Here is a list of query strings you can use with this endpoint:
+* `id` - The ID of the user e.g. "EE3DXqg2iR1GoOJ4uaWJEvbsKHtUjw8Hx6pTPAq6ea7fgR3n".
+* `username` - The username of the user e.g. "NEXARDA" (case doesnt matter).
