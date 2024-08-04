@@ -11,6 +11,7 @@ Here is a list of all available endpoints you can use.
 * [Product Feed](#product-feed)
 * [User Avatar](#user-avatar)
 * [User Details](#user-details)
+* [Product Embed](#product-embed)
 
 ***
 
@@ -366,3 +367,10 @@ Here is a list of query strings you can use with this endpoint:
 Here is a list of query strings you can use with this endpoint:
 * `id` - The ID of the user e.g. "EE3DXqg2iR1GoOJ4uaWJEvbsKHtUjw8Hx6pTPAq6ea7fgR3n".
 * `username` - The username of the user e.g. "NEXARDA" (case doesnt matter).
+
+## Product Embed
+**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/embed" target="_blank">https://www.nexarda.com/api/v3/embed</a> — `GET`<br>
+**Endpoint Description:** Displays a product embed block directly on a web page (for website owners).
+
+**Example Usage:** TODO<br>
+**Example Request:** <a href="https://www.nexarda.com/api/v3/embed?type=buy_game_button&game=50" target="_blank">https://www.nexarda.com/api/v3/embed?type=buy_game_button&game=50</a><br>
