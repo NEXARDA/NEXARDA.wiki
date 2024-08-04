@@ -373,4 +373,10 @@ Here is a list of query strings you can use with this endpoint:
 **Endpoint Description:** Displays a product embed block directly on a web page (for website owners).
 
 **Example Usage:** TODO<br>
-**Example Request:** <a href="https://www.nexarda.com/api/v3/embed?type=buy_game_button&game=50" target="_blank">https://www.nexarda.com/api/v3/embed?type=buy_game_button&game=50</a><br>
+**Example Request:** <a href="https://www.nexarda.com/api/v3/embed?type=buy_game_button&id=50" target="_blank">https://www.nexarda.com/api/v3/embed?type=buy_game_button&id=50</a>
+
+**Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
+Here is a list of query strings you can use with this endpoint:
+* `type` - The type of embed (allowed values: buy_game_button).
+* `id` - The ID of the product (depending on selected type) e.g. 50.
+* `output` - The output/display method (allowed values: html, js) which defaults to "html".
