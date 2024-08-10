@@ -372,11 +372,13 @@ Here is a list of query strings you can use with this endpoint:
 **Endpoint URL:** <a href="https://www.nexarda.com/api/v3/embed" target="_blank">https://www.nexarda.com/api/v3/embed</a> — `GET`<br>
 **Endpoint Description:** Displays a product embed block directly on a web page (for website owners).
 
-**Example Usage:** TODO<br>
+**Example Usage:** I want to show the compare button embed within a HTML Iframe to place on my website.<br>
 **Example Request:** <a href="https://www.nexarda.com/api/v3/embed?type=buy_game_button&id=50" target="_blank">https://www.nexarda.com/api/v3/embed?type=buy_game_button&id=50</a>
 
 **Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
 Here is a list of query strings you can use with this endpoint:
-* `type` - The type of embed (allowed values: buy_game_button).
+* `type` - The type of embed (allowed values: buy_game_button, buy_console_button).
 * `id` - The ID of the product (depending on selected type) e.g. 50.
 * `output` - The output/display method (allowed values: html, js) which defaults to "html".
+
+For other button design variants please use the "Embed & Share" option on the website.
