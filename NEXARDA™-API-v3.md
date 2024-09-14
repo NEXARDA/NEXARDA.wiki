@@ -377,7 +377,7 @@ Here is a list of query strings you can use with this endpoint:
 
 **Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
 Here is a list of query strings you can use with this endpoint:
-* `type` - The type of embed (allowed values: buy_game_button, buy_console_button).
+* `type` - The type of embed (allowed values: buy_game_button, buy_console_button, buy_game_card, buy_console_card).
 * `id` - The ID of the product (depending on selected type) e.g. 50.
 * `output` - The output/display method (allowed values: html, js) which defaults to "html".
 
