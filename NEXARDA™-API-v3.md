@@ -12,6 +12,7 @@ Here is a list of all available endpoints you can use.
 * [User Avatar](#user-avatar)
 * [User Details](#user-details)
 * [Product Embed](#product-embed)
+* [Find Product (External Providers)](#find-product)
 
 ***
 
@@ -382,3 +383,15 @@ Here is a list of query strings you can use with this endpoint:
 * `output` - The output/display method (allowed values: html, js) which defaults to "html".
 
 For other button design variants please use the "Embed & Share" option on the website.
+
+## Find Product
+**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/find" target="_blank">https://www.nexarda.com/api/v3/find</a> — `GET`<br>
+**Endpoint Description:** Find a product and redirect to the page by an external product/app ID e.g. Steam.
+
+**Example Usage:** I want to find the NEXARDA™ product page for the game "Warhammer 40,000: Space Marine 2" based off its Steam app ID.<br>
+**Example Request:** <a href="https://www.nexarda.com/api/v3/find?steam=2183900" target="_blank">https://www.nexarda.com/api/v3/find?steam=2183900</a>
+
+**Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
+Here is a list of query strings you can use with this endpoint:
+* `steam` - The Steam app ID (e.g. 2183900).
+* `gog` - The GOG product ID (e.g. 2147483111).
