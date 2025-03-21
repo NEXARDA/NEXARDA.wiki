@@ -343,11 +343,10 @@ Here is a list of query strings you can use with this endpoint:
         "custom_title": "Game more, for less!",
         "rank": {
             "id": "STAFF_NEXARDA",
-            "name": "NEXARDA",
-            "name_clean": "NEXARDA (Staff)",
+            "label": "NEXARDA",
+            "name": "NEXARDA (Staff)",
             "hex": "#32a0ac",
-            "staff": true,
-            "access_level": 99
+            "staff": true
         },
         "profile_page": "https://www.nexarda.com/users/NEXARDA",
         "join_date": 1536697323,
