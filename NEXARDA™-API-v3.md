@@ -181,8 +181,6 @@ Here is a list of query strings you can use with this endpoint:
 **Example Request:** <a href="https://www.nexarda.com/api/v3/prices?type=game&id=2781&currency=GBP" target="_blank">https://www.nexarda.com/api/v3/prices?type=game&id=2781&currency=GBP</a><br>
 **Example Response:** Please see the example provided below.
 
-<img src="https://lingtalfi.com/services/pngtext?color=ff0000&size=16&text=Note:%20This%20endpoint%20is%20currently%20not%20finished%20and%20may%20change%20in%20the%20future!"><br>
-
 ```json
 {
     "success": true,
@@ -205,12 +203,12 @@ Here is a list of query strings you can use with this endpoint:
         "regions": ["Global", "Europe"],
         "list": [
             {
-                "url": "https://www.nexarda.com/redirect/UFVSQ0hBU0VfTElOSyA2MDk3OA==?currency=GBP",
+                "url": "https://nexarda.co/plg/60967?currency=GBP",
                 "store": {
-                    "name": "Gamivo",
-                    "image": "https://imgcdn1.nexarda.com/main/static/game-stores/gamivo.png",
-                    "type": "Marketplace",
-                    "official": false
+                    "name": "ShopTo",
+                    "image": "https://imgcdn1.nexarda.com/main/static/game-stores/shopto.png",
+                    "type": "Official Store",
+                    "official": true
                 },
                 "edition": "Standard Edition",
                 "edition_full": "Standard Edition FOR:WINDOWS",
@@ -225,7 +223,7 @@ Here is a list of query strings you can use with this endpoint:
                     "price_without": -99,
                     "terms": "No information provided."
                 }
-            },
+            }
             ...
         ]   
     }
@@ -254,10 +252,10 @@ Here is a list of query strings you can use with this endpoint:
 
 ## Product Feed
 **Endpoint URL:** <a href="https://www.nexarda.com/api/v3/feed" target="_blank">https://www.nexarda.com/api/v3/feed</a> — `GET`<br>
-**Endpoint Description:** Fetches a list of all products from NEXARDA™. This requires a feed API key - please <a href="https://www.nexarda.com/contact" target="_blank">contact us</a> for one.
+**Endpoint Description:** Fetches a list of all products from NEXARDA™. This requires an API key - please <a href="https://www.nexarda.com/contact" target="_blank">contact us</a> for one.
 
 **Example Usage:** I want to get the full list of games and consoles/gear, and loop through the results.<br>
-**Example Request:** <a href="https://www.nexarda.com/api/v3/feed?key=EXAMPLE_API_KEY" target="_blank">https://www.nexarda.com/api/v3/feed?key=EXAMPLE_API_KEY</a><br>
+**Example Request:** <a href="https://www.nexarda.com/api/v3/feed?key=EXAMPLE_API_KEY" target="_blank">https://www.nexarda.com/api/v3/feed</a><br>
 **Example Response:** Please see the example provided below.
 
 ```json
@@ -303,9 +301,9 @@ Here is a list of query strings you can use with this endpoint:
 }
 ```
 
-**Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
-Here is a list of query strings you can use with this endpoint:
-* `key` - Your given feed API key.
+**HTTP Headers:** You can also send headers to modify and authenticate your request.<br>
+Here is a list of headers you can use with this endpoint:
+* `X-API-Key: YOUR_API_KEY` - Your developer API key.
 
 ***
 
@@ -319,7 +317,7 @@ Here is a list of query strings you can use with this endpoint:
 **Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
 Here is a list of query strings you can use with this endpoint:
 * `id` - The ID of the user e.g. "EE3DXqg2iR1GoOJ4uaWJEvbsKHtUjw8Hx6pTPAq6ea7fgR3n".
-* `username` - The username of the user e.g. "NEXARDA" (case doesnt matter).
+* `username` - The username of the user e.g. "NEXARDA" (case doesn't matter).
 * `size` - The size (in pixels) of the image to return between 16 and 520 (will always be square 1:1 ratio).
 
 ***
@@ -366,7 +364,7 @@ Here is a list of query strings you can use with this endpoint:
 **Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
 Here is a list of query strings you can use with this endpoint:
 * `id` - The ID of the user e.g. "EE3DXqg2iR1GoOJ4uaWJEvbsKHtUjw8Hx6pTPAq6ea7fgR3n".
-* `username` - The username of the user e.g. "NEXARDA" (case doesnt matter).
+* `username` - The username of the user e.g. "NEXARDA" (case doesn't matter).
 
 ## Product Embed
 **Endpoint URL:** <a href="https://www.nexarda.com/api/v3/embed" target="_blank">https://www.nexarda.com/api/v3/embed</a> — `GET`<br>
