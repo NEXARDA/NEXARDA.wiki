@@ -410,7 +410,7 @@ Here is a list of query strings you can use with this endpoint:
 **Example Request:** <a href="https://www.nexarda.com/api/v3/taxonomies?type=game_genres" target="_blank">https://www.nexarda.com/api/v3/taxonomies?type=game_genres</a><br>
 **Example Response:** Please see the example provided below.
 
-<a href="https://www.postman.com/nexarda/request/skjd2e9" title="Run in Postman" target="_blank"><img src="https://imgcdn1.nexarda.com/main/static/extra/api-postman-button.png" alt="Run in Postman"></a>
+<a href="https://www.postman.com/nexarda/nexarda-public-api-examples/request/skjd2e9/taxonomies" title="Run in Postman" target="_blank"><img src="https://imgcdn1.nexarda.com/main/static/extra/api-postman-button.png" alt="Run in Postman"></a>
 
 ```json
 {
