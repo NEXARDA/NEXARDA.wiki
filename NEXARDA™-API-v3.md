@@ -1,6 +1,7 @@
 <a href="https://www.nexarda.com/"><img src="https://imgcdn1.nexarda.com/main/static/branding/logo.svg" width="420"></a>
 
-**Note:** This documentation is partially complete - some endpoints remain undocumented and some parameters may be missing.
+**Note:** This documentation is partially complete - some endpoints remain undocumented or partially documented.<br>
+**Note:** Some endpoints have a "Run in Postman" button meaning you can test it before integrating.
 
 # Available Endpoints
 Here is a list of all available endpoints you can use.
@@ -408,6 +409,8 @@ Here is a list of query strings you can use with this endpoint:
 **Example Usage:** I want to fetch the game genres used to categorise video games.<br>
 **Example Request:** <a href="https://www.nexarda.com/api/v3/taxonomies?type=game_genres" target="_blank">https://www.nexarda.com/api/v3/taxonomies?type=game_genres</a><br>
 **Example Response:** Please see the example provided below.
+
+<a href="https://www.postman.com/nexarda/request/skjd2e9" title="Run in Postman" target="_blank"><img src="https://imgcdn1.nexarda.com/main/static/extra/api-postman-button.png" alt="Run in Postman"></a>
 
 ```json
 {
