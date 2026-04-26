@@ -1,5 +1,7 @@
 <a href="https://www.nexarda.com/"><img src="https://imgcdn1.nexarda.com/main/static/branding/logo.svg" width="420"></a>
 
+**Note:** This documentation is partially complete - some endpoints remain undocumented and some parameters may be missing.
+
 # Available Endpoints
 Here is a list of all available endpoints you can use.
 * [Website Status](#website-status)
@@ -13,6 +15,7 @@ Here is a list of all available endpoints you can use.
 * [User Details](#user-details)
 * [Product Embed](#product-embed)
 * [Find Product (External Providers)](#find-product)
+* [Taxonomies](#taxonomies)
 
 ***
 
@@ -397,3 +400,31 @@ Here is a list of query strings you can use with this endpoint:
 * `output` - The output/display method (allowed values: redirect, json) which defaults to "redirect".
 * `steam` - The Steam app ID (e.g. 2183900).
 * `gog` - The GOG product ID (e.g. 2147483111).
+
+## Taxonomies
+**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/taxonomies" target="_blank">https://www.nexarda.com/api/v3/taxonomies</a> — `GET`<br>
+**Endpoint Description:** Get website taxonomies e.g. video game genres and video game features.
+
+**Example Usage:** I want to fetch the game genres used to categorise video games.<br>
+**Example Request:** <a href="https://www.nexarda.com/api/v3/taxonomies?type=game_genres" target="_blank">https://www.nexarda.com/api/v3/taxonomies?type=game_genres</a><br>
+**Example Response:** Please see the example provided below.
+
+```json
+{
+    "success": false,
+    "code": "game_genres_listed",
+    "message": "Here is a list of all video game genres and tags.",
+    "genres": [
+        {
+            "id": "2D",
+            "name": "2D",
+            "slug": "2d"
+        },
+        ...
+    ]
+}
+```
+
+**Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
+Here is a list of query strings you can use with this endpoint:
+* `type` - Display a specific taxonomy (allowed values: game_genres, game_features).
