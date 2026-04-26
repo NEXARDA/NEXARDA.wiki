@@ -23,7 +23,7 @@ Here is a list of all available endpoints you can use.
 **Example Usage:** I want to check if the website is currently accessible, the `online` value should be `true`.<br>
 **Example Response:** Please see the example provided below.
 
-<a href="https://www.postman.com/nexarda/request/43991332-542438db-3877-423b-a825-af7d762adfc7" title="Run in Postman" target="_blank"><img src="https://imgcdn1.nexarda.com/main/static/extra/api-postman-button.png" alt="Run in Postman"></a>
+<a href="https://www.postman.com/nexarda/request/43991332-5f6b69c5-ae97-4e53-a693-e9f86d30b14a" title="Run in Postman" target="_blank"><img src="https://imgcdn1.nexarda.com/main/static/extra/api-postman-button.png" alt="Run in Postman"></a>
 
 ```json
 {
@@ -82,6 +82,8 @@ Here is a list of all available endpoints you can use.
 **Example Usage:** I want to search for a video game with the name "Example Game", and fetch the product ID.<br>
 **Example Request:** <a href="https://www.nexarda.com/api/v3/search?type=games&q=Example+Game" target="_blank">https://www.nexarda.com/api/v3/search?type=games&q=Example+Game</a><br>
 **Example Response:** Please see the example provided below.
+
+<a href="https://www.postman.com/nexarda/request/43991332-542438db-3877-423b-a825-af7d762adfc7" title="Run in Postman" target="_blank"><img src="https://imgcdn1.nexarda.com/main/static/extra/api-postman-button.png" alt="Run in Postman"></a>
 
 ```json
 {
