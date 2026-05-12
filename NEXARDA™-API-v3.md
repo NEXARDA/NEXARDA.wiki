@@ -37,14 +37,14 @@ Here is a list of all available endpoints you can use.
 }
 ```
 
-***
-
 ## Retailers List
 **Endpoint URL:** <a href="https://www.nexarda.com/api/v3/retailers" target="_blank">https://www.nexarda.com/api/v3/retailers</a> — `GET`<br>
 **Endpoint Description:** Fetches the list of currently active approved NEXARDA™ retailers.
 
 **Example Usage:** I want to get the full list of retailers, and loop through the results.<br>
 **Example Response:** Please see the example provided below.
+
+<a href="https://www.postman.com/nexarda/nexarda-public-api-examples/request/bfhqr3k" title="Run in Postman" target="_blank"><img src="https://imgcdn1.nexarda.com/main/static/extra/api-postman-button.png" alt="Run in Postman"></a>
 
 ```json
 [
@@ -76,8 +76,6 @@ Here is a list of all available endpoints you can use.
     ...
 ]
 ```
-
-***
 
 ## Product Search
 **Endpoint URL:** <a href="https://www.nexarda.com/api/v3/search" target="_blank">https://www.nexarda.com/api/v3/search</a> — `GET`<br>
@@ -149,8 +147,6 @@ Here is a list of query strings you can use with this endpoint:
 * `output` - Returns the response in a specific format (allowed values: json, html).
 * `page` - Jump to a specific page number (has no effect when `type` is set to "summary").
 
-***
-
 ## Product Details
 **Endpoint URL:** <a href="https://www.nexarda.com/api/v3/product" target="_blank">https://www.nexarda.com/api/v3/product</a> — `GET`<br>
 **Endpoint Description:** Fetches NEXARDA™ product information for a specific item by ID.
@@ -178,8 +174,6 @@ Here is a list of query strings you can use with this endpoint:
     }
 }
 ```
-
-***
 
 ## Product Prices
 **Endpoint URL:** <a href="https://www.nexarda.com/api/v3/prices" target="_blank">https://www.nexarda.com/api/v3/prices</a> — `GET`<br>
@@ -238,25 +232,18 @@ Here is a list of query strings you can use with this endpoint:
 }
 ```
 
-***
-
 ## Random Product Image
 **Endpoint URL:** <a href="https://www.nexarda.com/api/v3/random-image" target="_blank">https://www.nexarda.com/api/v3/random-image</a> — `GET`<br>
 **Endpoint Description:** Displays a random NEXARDA™ product image and redirects to a compressed version of the image.
 
 **Example Usage:** I want to display a random video game hero banner image on my website.<br>
 **Example Request:** <a href="https://www.nexarda.com/api/v3/random-image?type=game.banner" target="_blank">https://www.nexarda.com/api/v3/random-image?type=game.banner</a><br>
-**Example Response:** Please see the example provided below.
 
-```
-Location: https://www.example.com/banner.png
-```
+<a href="https://www.postman.com/nexarda/nexarda-public-api-examples/request/5ahk7ww" title="Run in Postman" target="_blank"><img src="https://imgcdn1.nexarda.com/main/static/extra/api-postman-button.png" alt="Run in Postman"></a>
 
 **Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
 Here is a list of query strings you can use with this endpoint:
 * `type` - Display a specific type of product image (allowed values: game.banner, game.cover).
-
-***
 
 ## Product Feed
 **Endpoint URL:** <a href="https://www.nexarda.com/api/v3/feed" target="_blank">https://www.nexarda.com/api/v3/feed</a> — `GET`<br>
@@ -313,8 +300,6 @@ Here is a list of query strings you can use with this endpoint:
 Here is a list of headers you can use with this endpoint:
 * `X-API-Key: YOUR_API_KEY` - Your developer API key.
 
-***
-
 ## User Avatar
 **Endpoint URL:** <a href="https://www.nexarda.com/api/v3/avatar" target="_blank">https://www.nexarda.com/api/v3/avatar</a> — `GET`<br>
 **Endpoint Description:** Get the avatar image of a NEXARDA™ user (in PNG, JPG, WEBP or GIF format).
@@ -327,8 +312,6 @@ Here is a list of query strings you can use with this endpoint:
 * `id` - The ID of the user e.g. "EE3DXqg2iR1GoOJ4uaWJEvbsKHtUjw8Hx6pTPAq6ea7fgR3n".
 * `username` - The username of the user e.g. "NEXARDA" (case doesn't matter).
 * `size` - The size (in pixels) of the image to return between 16 and 520 (will always be square 1:1 ratio).
-
-***
 
 ## User Details
 **Endpoint URL:** <a href="https://www.nexarda.com/api/v3/user" target="_blank">https://www.nexarda.com/api/v3/user</a> — `GET`<br>
