@@ -5,77 +5,20 @@
 
 # Available Endpoints
 Here is a list of all available endpoints you can use.
-* [Website Status](#website-status)
-* [Retailers List](#retailers-list)
+* [Website Status](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Website-Status)
+* [Retailers List](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Retailers-List)
 * [Product Search](#product-search)
 * [Product Details](#product-details)
 * [Product Prices (Offers)](#product-prices)
 * [Random Product Image](#random-product-image)
-* [Product Feed](#product-feed)
-* [User Avatar](#user-avatar)
+* [Product Feed](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Feed)
+* [User Avatar](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Avatar)
 * [User Details](#user-details)
 * [Product Embed](#product-embed)
 * [Find Product (External Providers)](#find-product)
 * [Taxonomies](#taxonomies)
 
 ***
-
-## Website Status
-**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/status" target="_blank">https://www.nexarda.com/api/v3/status</a> — `GET`<br>
-**Endpoint Description:** Fetches the service status of NEXARDA™.
-
-**Example Usage:** I want to check if the website is currently accessible, the `online` value should be `true`.<br>
-**Example Response:** Please see the example provided below.
-
-<a href="https://www.postman.com/nexarda/request/43991332-5f6b69c5-ae97-4e53-a693-e9f86d30b14a" title="Run in Postman" target="_blank"><img src="https://imgcdn1.nexarda.com/main/static/extra/api-postman-button.png" alt="Run in Postman"></a>
-
-```json
-{
-    "online": true,
-    "under_development": false,
-    "reason": "..."
-}
-```
-
-## Retailers List
-**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/retailers" target="_blank">https://www.nexarda.com/api/v3/retailers</a> — `GET`<br>
-**Endpoint Description:** Fetches the list of currently active approved NEXARDA™ retailers.
-
-**Example Usage:** I want to get the full list of retailers, and loop through the results.<br>
-**Example Response:** Please see the example provided below.
-
-<a href="https://www.postman.com/nexarda/nexarda-public-api-examples/request/bfhqr3k" title="Run in Postman" target="_blank"><img src="https://imgcdn1.nexarda.com/main/static/extra/api-postman-button.png" alt="Run in Postman"></a>
-
-```json
-[
-    {
-        "id": 1,
-        "name": "Example Store",
-        "slug": "example-store",
-        "images": {
-            "icon": "https://imgcdn1.nexarda.com/main/static/game-stores/example-store.png",
-            "logo": "https://imgcdn1.nexarda.com/main/static/game-stores/example-store-large.png"
-        },
-        "type": "Official Store",
-        "is_official_store": true,
-        "is_affiliate": false,
-        "description": "...",
-        "css_class": "store--example-store",
-        "website": "https://www.example.com/",
-        "previous_names": ["Renamed Example Store", "Another Store Name"],
-        "founded": 2005,
-        "coupons": [
-            {
-                "code": "EXAMPLE",
-                "terms": "Save 5% on your first purchase!",
-                "discount": 5
-            },
-            ...
-        ]
-    },
-    ...
-]
-```
 
 ## Product Search
 **Endpoint URL:** <a href="https://www.nexarda.com/api/v3/search" target="_blank">https://www.nexarda.com/api/v3/search</a> — `GET`<br>
@@ -244,74 +187,6 @@ Here is a list of query strings you can use with this endpoint:
 **Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
 Here is a list of query strings you can use with this endpoint:
 * `type` - Display a specific type of product image (allowed values: game.banner, game.cover).
-
-## Product Feed
-**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/feed" target="_blank">https://www.nexarda.com/api/v3/feed</a> — `GET`<br>
-**Endpoint Description:** Fetches a list of all products from NEXARDA™. This requires an API key - please <a href="https://www.nexarda.com/contact" target="_blank">contact us</a> for one.
-
-**Example Usage:** I want to get the full list of games and consoles/gear, and loop through the results.<br>
-**Example Request:** <a href="https://www.nexarda.com/api/v3/feed?key=EXAMPLE_API_KEY" target="_blank">https://www.nexarda.com/api/v3/feed</a><br>
-**Example Response:** Please see the example provided below.
-
-```json
-{
-    "success": true,
-    "message": "Feed built successfully with 2,795 products.",
-    "games": [
-        {
-            "id": 1967,
-            "name": "1080° Snowboarding",
-            "slug": "/games/1080-snowboarding-(1967)",
-            "prices": {
-                "GBP": 15,
-                "EUR": "unavailable",
-                "USD": "unavailable"
-            },
-            "discounts": {
-                "GBP": 0,
-                "EUR": 0,
-                "USD": 0
-            }
-        },
-        ...
-    ],
-    "consoles": [
-        {
-            "id": 19,
-            "name": "Nintendo Switch Lite",
-            "slug": "/consoles/nintendo-switch-lite-(19)",
-            "prices": {
-                "GBP": 165,
-                "EUR": 270.84,
-                "USD": 199.99
-            },
-            "discounts": {
-                "GBP": 0,
-                "EUR": 0,
-                "USD": 0
-            }
-        },
-        ...
-    ]
-}
-```
-
-**HTTP Headers:** You can also send headers to modify and authenticate your request.<br>
-Here is a list of headers you can use with this endpoint:
-* `X-API-Key: YOUR_API_KEY` - Your developer API key.
-
-## User Avatar
-**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/avatar" target="_blank">https://www.nexarda.com/api/v3/avatar</a> — `GET`<br>
-**Endpoint Description:** Get the avatar image of a NEXARDA™ user (in PNG, JPG, WEBP or GIF format).
-
-**Example Usage:** I want to get a thumbnail sized avatar of a user (64px by 64px).<br>
-**Example Request:** <a href="https://www.nexarda.com/api/v3/avatar?username=NEXARDA&size=64" target="_blank">https://www.nexarda.com/api/v3/avatar?username=NEXARDA&size=64</a><br>
-
-**Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
-Here is a list of query strings you can use with this endpoint:
-* `id` - The ID of the user e.g. "EE3DXqg2iR1GoOJ4uaWJEvbsKHtUjw8Hx6pTPAq6ea7fgR3n".
-* `username` - The username of the user e.g. "NEXARDA" (case doesn't matter).
-* `size` - The size (in pixels) of the image to return between 16 and 520 (will always be square 1:1 ratio).
 
 ## User Details
 **Endpoint URL:** <a href="https://www.nexarda.com/api/v3/user" target="_blank">https://www.nexarda.com/api/v3/user</a> — `GET`<br>
