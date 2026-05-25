@@ -13,7 +13,8 @@ Here is a list of all available endpoints you can use.
 * [Random Product Image](#random-product-image)
 * [Product Feed](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Feed)
 * [User Avatar](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Avatar)
-* [User Details](#user-details)
+* [User Details](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Details)
+* [User Session](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Session)
 * [Product Embed](#product-embed)
 * [Find Product (External Providers)](#find-product)
 * [Taxonomies](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Taxonomies)
@@ -102,50 +103,6 @@ Here is a list of query strings you can use with this endpoint:
 **Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
 Here is a list of query strings you can use with this endpoint:
 * `type` - Display a specific type of product image (allowed values: game.banner, game.cover).
-
-## User Details
-**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/user" target="_blank">https://www.nexarda.com/api/v3/user</a> — `GET`<br>
-**Endpoint Description:** Get details of a NEXARDA™ user (e.g. followers, online status and username).
-
-**Example Usage:** I want to fetch the details of a specific user.<br>
-**Example Request:** <a href="https://www.nexarda.com/api/v3/user?username=NEXARDA" target="_blank">https://www.nexarda.com/api/v3/user?username=NEXARDA</a><br>
-**Example Response:** Please see the example provided below.
-
-```json
-{
-    "success": true,
-    "message": "Here are the details of this user.",
-    "code": "user_found",
-    "info": {
-        "id": "EE3DXqg2iR1GoOJ4uaWJEvbsKHtUjw8Hx6pTPAq6ea7fgR3n",
-        "username": "NEXARDA",
-        "custom_title": "Game more, for less!",
-        "rank": {
-            "id": "STAFF_NEXARDA",
-            "label": "NEXARDA",
-            "name": "NEXARDA (Staff)",
-            "hex": "#32a0ac",
-            "staff": true
-        },
-        "profile_page": "https://www.nexarda.com/users/NEXARDA",
-        "join_date": 1536697323,
-        "followers": 7,
-        "reviews_published": 0,
-        "forum_posts": 5,
-        "blog_posts_published": 0,
-        "games_in_wish_list": 0,
-        "games_in_library": 0,
-        "verified": true,
-        "suspended": false,
-        "online_status": "Offline"
-    }
-}
-```
-
-**Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
-Here is a list of query strings you can use with this endpoint:
-* `id` - The ID of the user e.g. "EE3DXqg2iR1GoOJ4uaWJEvbsKHtUjw8Hx6pTPAq6ea7fgR3n".
-* `username` - The username of the user e.g. "NEXARDA" (case doesn't matter).
 
 ## Product Embed
 **Endpoint URL:** <a href="https://www.nexarda.com/api/v3/embed" target="_blank">https://www.nexarda.com/api/v3/embed</a> — `GET`<br>
