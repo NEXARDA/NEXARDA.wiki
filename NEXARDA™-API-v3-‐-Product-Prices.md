@@ -4,7 +4,7 @@
 | -------------: | :------------- |
 | **Endpoint Description:** | Fetches the prices (aka. purchase links or offers) for a specific NEXARDA™ product. |
 | **Endpoint URL:** | <a href="https://www.nexarda.com/api/v3/prices" target="_blank">https://www.nexarda.com/api/v3/prices</a> |
-| **Example Usage:** | I want to fetch the prices for the video game 'Six Days in Fallujah' in GBP (£). |
+| **Example Usage:** | I want to fetch the prices for the video game <a href="https://www.nexarda.com/games/six-days-in-fallujah-(2781)" target="_blank">Six Days in Fallujah</a> in GBP (£). |
 | **Example Request:** | <a href="https://www.nexarda.com/api/v3/prices?type=game&id=2781&currency=GBP" target="_blank">https://www.nexarda.com/api/v3/prices?type=game&id=2781&currency=GBP</a> |
 | **Request Methods:** | `GET` |
 | **Response Formats:** | `JSON` |
