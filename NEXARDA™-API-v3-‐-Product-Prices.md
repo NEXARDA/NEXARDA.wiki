@@ -10,7 +10,7 @@
 | **Response Formats:** | `JSON` |
 | **API Restrictions:** | 🌎 Public (No API Key Required) |
 | **CORS Supported:** | ✅ Yes |
-| **Special Notes:** | Each item in the `prices` object and `prices.list` list can have different keys depending on the `type` filter passed. |
+| **Special Notes:** | Each item in the `prices` object can have different keys depending on the `type` filter passed.<br>Each item in the `prices.list` list can have different keys depending on the `type` filter passed. |
 
 # Try It Yourself
 
