@@ -20,6 +20,8 @@ You can run this endpoint with a <a href="https://www.postman.com" target="_blan
 
 # Example Response
 
+This is an example response from the provided example request. The actual response may differ - please refer to the Postmark test for this endpoint to see live response formats, as this endpoint may have changed or added new data since documentation was written.
+
 ```jsonc
 {
     "success": true,
