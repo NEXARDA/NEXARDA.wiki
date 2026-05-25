@@ -21,7 +21,29 @@ You can run this endpoint with a <a href="https://www.postman.com" target="_blan
 # Example Response
 
 ```jsonc
-coming soon
+{
+    "success": true,
+    "code": "games_feed_built", //See below for possible codes.
+    "message": "Video games and bundles feed built successfully with 3,381 items.",
+    "items": [
+        {
+            "id": 3769,
+            "name": "007 First Light",
+            "slug": "/games/007-first-light-(3769)",
+            "prices": {
+                "GBP": 38.04,
+                "EUR": 42.5,
+                "USD": 50.63
+            },
+            "discounts": {
+                "GBP": 13,
+                "EUR": 13,
+                "USD": 13
+            }
+        },
+        //This list will continue...
+    ]
+}
 ```
 
 # Response Codes
