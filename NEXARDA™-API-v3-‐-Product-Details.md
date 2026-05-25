@@ -23,7 +23,64 @@ You can run this endpoint with a <a href="https://www.postman.com" target="_blan
 This is an example response from the provided example request. The actual response may differ - please refer to the Postmark test for this endpoint to see live response formats, as this endpoint may have changed or added new data since documentation was written.
 
 ```jsonc
-coming soon
+{
+    "success": true,
+    "code": "game_found", //See below for possible codes.
+    "message": "Video game product found (is valid).",
+    "product": {
+        "type": "game",
+        "id": 101,
+        "name": "Dark Souls Remastered",
+        "slug": "/games/dark-souls-remastered-(101)",
+        "short_desc": "Then, there was fire. Re-experience the critically acclaimed, genre-defining game that started it all. Beautifully remastered, return to Lordran in stunning high-definition detail running at 60fps. Dark Souls Remastered includes the main game plus the Artorias of the Abyss DLC.",
+        "images": {
+            "cover": "https://imgcdn1.nexarda.com/uploads/-/2021/1639232400-3fd9f4a37b76ed321ae5189902019a828254346a56797d78bf7a04b4705c4940.jpg",
+            "banner": "https://imgcdn1.nexarda.com/uploads/-/2021/1639232400-bfdede4f80267fba3eb407af4f2275c24e640553364b29a0e86cdbf1831e74c6.jpg"
+        },
+        "release": 1527120000,
+        "upcoming": false,
+        "developers": [
+            {
+                "id": 19,
+                "name": "Bandai Namco Entertainment",
+                "slug": "/studios/bandai-namco-entertainment-(19)"
+            }
+        ],
+        "publishers": [
+            {
+                "id": 43,
+                "name": "FromSoftware",
+                "slug": "/studios/fromsoftware-(43)"
+            },
+            {
+                "id": 19,
+                "name": "Bandai Namco Entertainment",
+                "slug": "/studios/bandai-namco-entertainment-(19)"
+            }
+        ],
+        "platforms": [
+            "Steam",
+            "Xbox One",
+            "PlayStation 4",
+            "Nintendo Switch"
+        ],
+        "systems": [
+            "PC",
+            "Console"
+        ],
+        "media": {
+            "screenshots": [
+                "https://imgcdn1.nexarda.com/uploads/-/2021/1614028366-5899b0720a9da7c0ea03cdc240a5ae6b9dcc7dbb0fe11f7f63d4bbbdc77d7a09.jpg",
+                "https://imgcdn1.nexarda.com/uploads/-/2021/1614028366-06ebe5469be107b1ab183396b14a66d7c85cbfd7147553bb5be167bf6b22951a.jpg",
+                "https://imgcdn1.nexarda.com/uploads/-/2021/1614028366-3d0b7b9b72aab6a20b21af0af69e0eb4e52ba0e164023da9bb551ae1dc94c05b.jpg"
+            ],
+            "youtube_trailer_ids": [
+                "KfjG9ZLGBHE"
+            ],
+            "raw_trailer_urls": []
+        }
+    }
+}
 ```
 
 # Response Codes
