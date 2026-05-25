@@ -11,39 +11,57 @@
 | **CORS Supported:** | ✅ Yes |
 
 # Try It Yourself
+
 You can run this endpoint with a <a href="https://www.postman.com" target="_blank">Postman</a> account in our <a href="https://www.postman.com/nexarda/nexarda-public-api-examples/collection/43991332-86a4ac66-4954-4d7a-81b9-1b540e410c7f" target="_blank">Public API Examples</a> collection.
 
 <a href="https://www.postman.com/nexarda/nexarda-public-api-examples/request/bfhqr3k" title="Run in Postman" target="_blank"><img src="https://imgcdn1.nexarda.com/main/static/extra/api-postman-button.png" alt="Run in Postman"></a>
 
 # Example Response
 
-```json
-[
-    {
-        "id": 1,
-        "name": "Example Store",
-        "slug": "example-store",
-        "images": {
-            "icon": "https://imgcdn1.nexarda.com/main/static/game-stores/example-store.png",
-            "logo": "https://imgcdn1.nexarda.com/main/static/game-stores/example-store-large.png"
-        },
-        "type": "Official Store",
-        "is_official_store": true,
-        "is_affiliate": false,
-        "description": "...",
-        "css_class": "store--example-store",
-        "website": "https://www.example.com/",
-        "previous_names": ["Renamed Example Store", "Another Store Name"],
-        "founded": 2005,
-        "coupons": [
-            {
-                "code": "EXAMPLE",
-                "terms": "Save 5% on your first purchase!",
-                "discount": 5
+```jsonc
+{
+    "success": true,
+    "code": "retailers_found", //See below for possible codes.
+    "retailers": [
+        {
+            "id": 1,
+            "name": "2Game",
+            "slug": "2game",
+            "images": {
+                "icon": "https://imgcdn1.nexarda.com/main/static/game-stores/2game.png",
+                "logo": "https://imgcdn1.nexarda.com/main/static/game-stores/2game-large.png"
             },
-            ...
-        ]
-    },
-    ...
-]
+            "type": "Official Store",
+            "is_official_store": true,
+            "is_affiliate": true,
+            "description": "As an official authorized digital retailer we have a digital distribution agreement with the publishers, granting us the rights to sell their products.",
+            "css_class": "store--twogame",
+            "website": "https://2game.com/",
+            "previous_names": [],
+            "alt_names": [],
+            "founded": 2014,
+            "coupons": [
+                {
+                    "code": "NEXARDA",
+                    "terms": "Should work on everything.",
+                    "discount": 5,
+                    "is_valid": true
+                }
+            ],
+            "is_searchable_marketplace": false,
+            "total_purchase_links": {
+                "all": 912,
+                "games": 912,
+                "consoles": 0
+            }
+        },
+        //This list will continue...
+    ]
+}
 ```
+
+# Response Codes
+
+Each response will return a JSON `code` value of one of the following:
+
+* ✅ `retailers_found` - The list of retailers was returned without issues.
