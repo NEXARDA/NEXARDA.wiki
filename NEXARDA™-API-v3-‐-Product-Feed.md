@@ -10,7 +10,7 @@
 | **Response Formats:** | `JSON` |
 | **API Restrictions:** | 🔑 Restricted (API Key Required) |
 | **CORS Supported:** | ❌ No |
-| **Special Notes:** | Each item in the `items` list has different keys depending on the `type` filter passed. |
+| **Special Notes:** | Each item in the `items` list can have different keys depending on the `type` filter passed. |
 
 # Try It Yourself
 
