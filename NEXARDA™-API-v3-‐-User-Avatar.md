@@ -2,9 +2,9 @@
 
 | &nbsp; | Value / Description |
 | -------------: | :------------- |
-| **Endpoint Description:** | Fetches the list of all approved NEXARDA™ retailers. |
+| **Endpoint Description:** | Fetches the avatar image of a NEXARDA™ user. |
 | **Endpoint URL:** | <a href="https://www.nexarda.com/api/v3/avatar" target="_blank">https://www.nexarda.com/api/v3/avatar</a> |
-| **Example Usage:** | I want to get a thumbnail sized avatar of a user (64px x 64px). |
+| **Example Usage:** | I want to get a thumbnail-sized avatar of a user (64px x 64px). |
 | **Example Request:** | <a href="https://www.nexarda.com/api/v3/avatar?username=NEXARDA&size=64" target="_blank">https://www.nexarda.com/api/v3/avatar?username=NEXARDA&size=64</a> |
 | **Request Methods:** | `GET` |
 | **Response Formats:** | `PNG` `JPG` `JPEG` `WEBP` `GIF` |
