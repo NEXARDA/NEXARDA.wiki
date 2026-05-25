@@ -11,16 +11,25 @@
 | **CORS Supported:** | ✅ Yes |
 
 # Try It Yourself
+
 You can run this endpoint with a <a href="https://www.postman.com" target="_blank">Postman</a> account in our <a href="https://www.postman.com/nexarda/nexarda-public-api-examples/collection/43991332-86a4ac66-4954-4d7a-81b9-1b540e410c7f" target="_blank">Public API Examples</a> collection.
 
 <a href="https://www.postman.com/nexarda/request/43991332-5f6b69c5-ae97-4e53-a693-e9f86d30b14a" title="Run in Postman" target="_blank"><img src="https://imgcdn1.nexarda.com/main/static/extra/api-postman-button.png" alt="Run in Postman"></a>
 
 # Example Response
 
-```json
+```jsonc
 {
+    "success": true,
+    "code": "status_found", //See below for possible codes.
     "online": true,
     "under_development": false,
     "reason": "..."
 }
 ```
+
+# Response Codes
+
+Each response will return a JSON `code` value of one of the following:
+
+* ✅ `status_found` - The website status was returned without issues.
