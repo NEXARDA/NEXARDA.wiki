@@ -3,8 +3,9 @@
 | &nbsp; | Value / Description |
 | -------------: | :------------- |
 | **Endpoint Description:** | Fetches the service status of NEXARDA™. |
-| **Example Usage:** | I want to check if the service is currently operational. |
 | **Endpoint URL:** | <a href="https://www.nexarda.com/api/v3/status" target="_blank">https://www.nexarda.com/api/v3/status</a> |
+| **Example Usage:** | I want to check if the service is currently operational. |
+| **Example Request:** | <a href="https://www.nexarda.com/api/v3/status" target="_blank">https://www.nexarda.com/api/v3/status</a> |
 | **Request Methods:** | `GET` |
 | **Response Formats:** | `JSON` |
 | **API Restrictions:** | 🌎 Public (No API Key Required) |
