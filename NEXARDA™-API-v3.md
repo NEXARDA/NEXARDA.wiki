@@ -8,8 +8,8 @@ Here is a list of all available endpoints you can use.
 * [Website Status](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Website-Status)
 * [Retailers List](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Retailers-List)
 * [Product Search](#product-search)
-* [Product Details](#product-details)
-* [Product Prices (Offers)](#product-prices)
+* [Product Details](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Details)
+* [Product Prices (Offers)](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Prices)
 * [Random Product Image](#random-product-image)
 * [Product Feed](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Feed)
 * [User Avatar](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Avatar)
@@ -89,91 +89,6 @@ Here is a list of query strings you can use with this endpoint:
 * `currency` - Show prices in a specific currency (allowed values: GBP, EUR, USD).
 * `output` - Returns the response in a specific format (allowed values: json, html).
 * `page` - Jump to a specific page number (has no effect when `type` is set to "summary").
-
-## Product Details
-**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/product" target="_blank">https://www.nexarda.com/api/v3/product</a> — `GET`<br>
-**Endpoint Description:** Fetches NEXARDA™ product information for a specific item by ID.
-
-**Example Usage:** I want to fetch product information for the video game [Dark Souls Remastered](https://www.nexarda.com/games/dark-souls-remastered-(101)) - the ID of this game is "101".<br>
-**Example Request:** <a href="https://www.nexarda.com/api/v3/product?type=game&id=101" target="_blank">https://www.nexarda.com/api/v3/product?type=game&id=101</a><br>
-**Example Response:** Please see the example provided below.
-
-<img src="https://lingtalfi.com/services/pngtext?color=ff0000&size=16&text=Note:%20This%20endpoint%20is%20currently%20not%20finished%20and%20may%20change%20in%20the%20future!"><br>
-
-```json
-{
-    "success": true,
-    "message": "Product found (is valid).",
-    "product": {
-        "type": "game",
-        "id": "101",
-        "name": "Dark Souls Remastered",
-        "slug": "/games/dark-souls-remastered-(101)",
-        "images": {
-            "cover": "https://www.example.com/cover.png",
-            "banner": "https://www.example.com/banner.png"
-        },
-        "release": 1593388800
-    }
-}
-```
-
-## Product Prices
-**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/prices" target="_blank">https://www.nexarda.com/api/v3/prices</a> — `GET`<br>
-**Endpoint Description:** Fetches all stored product offers for a specific NEXARDA™ product.
-
-**Example Usage:** I want to display all price offers for [Six Days in Fallujah](https://www.nexarda.com/games/six-days-in-fallujah-(2781)) on my website.<br>
-**Example Request:** <a href="https://www.nexarda.com/api/v3/prices?type=game&id=2781&currency=GBP" target="_blank">https://www.nexarda.com/api/v3/prices?type=game&id=2781&currency=GBP</a><br>
-**Example Response:** Please see the example provided below.
-
-```json
-{
-    "success": true,
-    "message": "Here are the prices for \"Six Days in Fallujah\".",
-    "info": {
-        "id": 2781,
-        "name": "Six Days in Fallujah",
-        "slug": "/games/six-days-in-fallujah-(2781)",
-        "cover": "https://www.example.com/cover.png",
-        "banner": "https://www.example.com/banner.png",
-        "release": 1687392000
-    },
-    "prices": {
-        "currency": "GBP",
-        "lowest": 21.25,
-        "highest": 32.99,
-        "stores": 20,
-        "offers": 20,
-        "editions": ["Standard Edition"],
-        "regions": ["Global", "Europe"],
-        "list": [
-            {
-                "url": "https://nexarda.co/plg/60967?currency=GBP",
-                "store": {
-                    "name": "ShopTo",
-                    "image": "https://imgcdn1.nexarda.com/main/static/game-stores/shopto.png",
-                    "type": "Official Store",
-                    "official": true
-                },
-                "edition": "Standard Edition",
-                "edition_full": "Standard Edition FOR:WINDOWS",
-                "region": "Global",
-                "available": false,
-                "price": -99,
-                "discount": 0,
-                "coupon": {
-                    "available": false,
-                    "discount": 0,
-                    "code": "",
-                    "price_without": -99,
-                    "terms": "No information provided."
-                }
-            }
-            ...
-        ]   
-    }
-}
-```
 
 ## Random Product Image
 **Endpoint URL:** <a href="https://www.nexarda.com/api/v3/random-image" target="_blank">https://www.nexarda.com/api/v3/random-image</a> — `GET`<br>
