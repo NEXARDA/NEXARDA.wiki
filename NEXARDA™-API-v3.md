@@ -16,7 +16,7 @@ Here is a list of all available endpoints you can use.
 * [User Details](#user-details)
 * [Product Embed](#product-embed)
 * [Find Product (External Providers)](#find-product)
-* [Taxonomies](#taxonomies)
+* [Taxonomies](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Taxonomies)
 
 ***
 
@@ -174,33 +174,3 @@ Here is a list of query strings you can use with this endpoint:
 * `output` - The output/display method (allowed values: redirect, json) which defaults to "redirect".
 * `steam` - The Steam app ID (e.g. 2183900).
 * `gog` - The GOG product ID (e.g. 2147483111).
-
-## Taxonomies
-**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/taxonomies" target="_blank">https://www.nexarda.com/api/v3/taxonomies</a> — `GET`<br>
-**Endpoint Description:** Get website taxonomies e.g. video game genres and video game features.
-
-**Example Usage:** I want to fetch the game genres used to categorise video games.<br>
-**Example Request:** <a href="https://www.nexarda.com/api/v3/taxonomies?type=game_genres" target="_blank">https://www.nexarda.com/api/v3/taxonomies?type=game_genres</a><br>
-**Example Response:** Please see the example provided below.
-
-<a href="https://www.postman.com/nexarda/nexarda-public-api-examples/request/skjd2e9/taxonomies" title="Run in Postman" target="_blank"><img src="https://imgcdn1.nexarda.com/main/static/extra/api-postman-button.png" alt="Run in Postman"></a>
-
-```json
-{
-    "success": false,
-    "code": "game_genres_listed",
-    "message": "Here is a list of all video game genres and tags.",
-    "genres": [
-        {
-            "id": "2D",
-            "name": "2D",
-            "slug": "2d"
-        },
-        ...
-    ]
-}
-```
-
-**Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
-Here is a list of query strings you can use with this endpoint:
-* `type` - Display a specific taxonomy (allowed values: game_genres, game_features).
