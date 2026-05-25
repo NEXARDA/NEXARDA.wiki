@@ -4,7 +4,7 @@
 | -------------: | :------------- |
 | **Endpoint Description:** | Fetches the details of a specific NEXARDA™ user. |
 | **Endpoint URL:** | <a href="https://www.nexarda.com/api/v3/user" target="_blank">https://www.nexarda.com/api/v3/user</a> |
-| **Example Usage:** | I want to fetch the details (e.g. followers and online status) of the <a href="https://www.nexarda.com/users/NEXARDA" target="_blank">NEXARDA user. |
+| **Example Usage:** | I want to fetch the details (e.g. followers and online status) of the <a href="https://www.nexarda.com/users/NEXARDA" target="_blank">NEXARDA</a> user. |
 | **Example Request:** | <a href="https://www.nexarda.com/api/v3/user?username=NEXARDA" target="_blank">https://www.nexarda.com/api/v3/user?username=NEXARDA</a> |
 | **Request Methods:** | `GET` |
 | **Response Formats:** | `JSON` |
