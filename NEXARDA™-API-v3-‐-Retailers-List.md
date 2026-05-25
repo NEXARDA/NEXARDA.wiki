@@ -3,8 +3,9 @@
 | &nbsp; | Value / Description |
 | -------------: | :------------- |
 | **Endpoint Description:** | Fetches the list of all approved NEXARDA™ retailers. |
-| **Example Usage:** | I want to get the full list of retailers, and loop through the results. |
 | **Endpoint URL:** | <a href="https://www.nexarda.com/api/v3/retailers" target="_blank">https://www.nexarda.com/api/v3/retailers</a> |
+| **Example Usage:** | I want to get the full list of retailers, and loop through the results. |
+| **Example Request:** | <a href="https://www.nexarda.com/api/v3/retailers" target="_blank">https://www.nexarda.com/api/v3/retailers</a> |
 | **Request Methods:** | `GET` |
 | **Response Formats:** | `JSON` |
 | **API Restrictions:** | 🌎 Public (No API Key Required) |
