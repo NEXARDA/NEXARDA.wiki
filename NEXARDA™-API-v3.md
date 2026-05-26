@@ -9,14 +9,14 @@ Here is a list of all available endpoints you can use.
 * [Retailers List](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Retailers-List)
 * [Product Search](#product-search)
 * [Product Details](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Details)
-* [Product Prices (Offers)](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Prices)
+* [Product Prices](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Prices)
 * [Random Product Image](#random-product-image)
 * [Product Feed](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Feed)
 * [User Avatar](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Avatar)
 * [User Details](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Details)
 * [User Session](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Session)
 * [Product Embed](#product-embed)
-* [Find Product (External Providers)](#find-product)
+* [Find Product](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Find-Product)
 * [Taxonomies](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Taxonomies)
 
 ***
@@ -118,16 +118,3 @@ Here is a list of query strings you can use with this endpoint:
 * `output` - The output/display method (allowed values: html, js) which defaults to "html".
 
 For other button design variants please use the "Embed & Share" option on the website.
-
-## Find Product
-**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/find" target="_blank">https://www.nexarda.com/api/v3/find</a> — `GET`<br>
-**Endpoint Description:** Find a product and redirect to the page (or output info) from an external product/app ID e.g. Steam.
-
-**Example Usage:** I want to find the NEXARDA™ product page for the game "Warhammer 40,000: Space Marine 2" based off its Steam app ID.<br>
-**Example Request:** <a href="https://www.nexarda.com/api/v3/find?steam=2183900" target="_blank">https://www.nexarda.com/api/v3/find?steam=2183900</a>
-
-**Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
-Here is a list of query strings you can use with this endpoint:
-* `output` - The output/display method (allowed values: redirect, json) which defaults to "redirect".
-* `steam` - The Steam app ID (e.g. 2183900).
-* `gog` - The GOG product ID (e.g. 2147483111).
