@@ -15,7 +15,7 @@ Here is a list of all available endpoints you can use.
 * [User Avatar](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Avatar)
 * [User Details](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Details)
 * [User Session](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Session)
-* [Product Embed](#product-embed)
+* [Product Embed](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Embed)
 * [Find Product](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Find-Product)
 * [Taxonomies](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Taxonomies)
 
@@ -90,18 +90,3 @@ Here is a list of query strings you can use with this endpoint:
 * `currency` - Show prices in a specific currency (allowed values: GBP, EUR, USD).
 * `output` - Returns the response in a specific format (allowed values: json, html).
 * `page` - Jump to a specific page number (has no effect when `type` is set to "summary").
-
-## Product Embed
-**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/embed" target="_blank">https://www.nexarda.com/api/v3/embed</a> — `GET`<br>
-**Endpoint Description:** Displays a product embed block directly on a web page (for website owners).
-
-**Example Usage:** I want to show the compare button embed within a HTML Iframe to place on my website.<br>
-**Example Request:** <a href="https://www.nexarda.com/api/v3/embed?type=buy_game_button&id=50" target="_blank">https://www.nexarda.com/api/v3/embed?type=buy_game_button&id=50</a>
-
-**Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
-Here is a list of query strings you can use with this endpoint:
-* `type` - The type of embed (allowed values: buy_game_button, buy_console_button, buy_game_card, buy_console_card).
-* `id` - The ID of the product (depending on selected type) e.g. 50.
-* `output` - The output/display method (allowed values: html, js) which defaults to "html".
-
-For other button design variants please use the "Embed & Share" option on the website.
