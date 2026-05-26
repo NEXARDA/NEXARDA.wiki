@@ -1,92 +1,33 @@
 <a href="https://www.nexarda.com/"><img src="https://imgcdn1.nexarda.com/main/static/branding/logo.svg" width="420"></a>
 
-**Note:** This documentation is partially complete - some endpoints remain undocumented or partially documented.<br>
-**Note:** Some endpoints have a "Run in Postman" button meaning you can test it before integrating.
-
 # Available Endpoints
+
 Here is a list of all available endpoints you can use.
-* [Website Status](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Website-Status)
-* [Retailers List](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Retailers-List)
-* [Product Search](#product-search)
-* [Product Details](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Details)
-* [Product Prices](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Prices)
-* [Random Image](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Random-Image)
-* [Product Feed](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Feed)
-* [User Avatar](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Avatar)
-* [User Details](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Details)
-* [User Session](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Session)
-* [Product Embed](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Embed)
-* [Find Product](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Find-Product)
-* [Taxonomies](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Taxonomies)
 
-***
+<ins>**General**</ins>
 
-## Product Search
-**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/search" target="_blank">https://www.nexarda.com/api/v3/search</a> — `GET`<br>
-**Endpoint Description:** Searches NEXARDA™ for entries including video games, game studios, game franchises, website users and game consoles.
+* [NEXARDA™ API v3 - Website Status](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Website-Status)
+* [NEXARDA™ API v3 - Taxonomies](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Taxonomies)
+* [NEXARDA™ API v3 - Random Image](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Random-Image)
 
-**Example Usage:** I want to search for a video game with the name "Example Game", and fetch the product ID.<br>
-**Example Request:** <a href="https://www.nexarda.com/api/v3/search?type=games&q=Example+Game" target="_blank">https://www.nexarda.com/api/v3/search?type=games&q=Example+Game</a><br>
-**Example Response:** Please see the example provided below.
+<ins>**Search & Discovery**</ins>
 
-<a href="https://www.postman.com/nexarda/request/43991332-542438db-3877-423b-a825-af7d762adfc7" title="Run in Postman" target="_blank"><img src="https://imgcdn1.nexarda.com/main/static/extra/api-postman-button.png" alt="Run in Postman"></a>
+* [NEXARDA™ API v3 - Search](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Search)
+* [NEXARDA™ API v3 - Find Product](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Find-Product)
 
-```json
-{
-    "success": true,
-    "message": "Showing 50 results for \"Example Game\".",
-    "results": {
-        "page": 1,
-        "pages": 39,
-        "shown": 50,
-        "total": 1948,
-        "items": [
-            {
-                "type": "Game",
-                "title": "Example Game (2008)",
-                "text": "This game is currently unavailable",
-                "slug": "/games/example-game-(2457)",
-                "image": "https://www.example.com/cover.png",
-                "game_info": {
-                    "id": "2457",
-                    "name": "Example Game",
-                    "short_desc": "...",
-                    "release_date": 1218641841,
-                    "upcoming": false,
-                    "delisted": false,
-                    "cancelled": false,
-                    "spotlight": true,
-                    "lowest_price": 21.50,
-                    "highest_discount": 35,
-                    "developers": [708],
-                    "publishers": [1543],
-                    "platforms": [
-                        {
-                            "name": "Steam",
-                            "slug": "steam",
-                            "icon": "fab fa-steam"
-                        },
-                        ...
-                    ],
-                    "age_ratings": [
-                        {
-                            "id": "esrb-mature",
-                            "name": "ESRB Mature (17+)"
-                        },
-                        ...
-                    ]
-                }
-            },
-            ...
-        ]
-    }
-}
-```
+<ins>**Data Feeds & Lists**</ins>
 
-**Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
-Here is a list of query strings you can use with this endpoint:
-* `q` - The search term e.g. "Example Game".
-* `type` - Search for a specific type of product (allowed values: games, franchises, users, consoles, summary).
-* `currency` - Show prices in a specific currency (allowed values: GBP, EUR, USD).
-* `output` - Returns the response in a specific format (allowed values: json, html).
-* `page` - Jump to a specific page number (has no effect when `type` is set to "summary").
+* [NEXARDA™ API v3 - Product Feed](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Feed)
+* [NEXARDA™ API v3 - Retailers List](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Retailers-List)
+
+<ins>**Products**</ins>
+
+* [NEXARDA™ API v3 - Product Embed](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Embed)
+* [NEXARDA™ API v3 - Product Details](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Details)
+* [NEXARDA™ API v3 - Product Prices](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Prices)
+
+<ins>**Users**</ins>
+
+* [NEXARDA™ API v3 - User Avatar](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Avatar)
+* [NEXARDA™ API v3 - User Details](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Details)
+* [NEXARDA™ API v3 - User Session](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Session)
