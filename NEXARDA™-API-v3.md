@@ -9,10 +9,11 @@ Here is a list of all available endpoints you can use.
 * [NEXARDA™ API v3 - Website Status](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Website-Status)
 * [NEXARDA™ API v3 - Taxonomies](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Taxonomies)
 * [NEXARDA™ API v3 - Random Image](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Random-Image)
+* [NEXARDA™ API v3 - Redirect](#) (Documentation Coming Soon)
 
 <ins>**Search & Discovery**</ins>
 
-* [NEXARDA™ API v3 - Search](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Search)
+* [NEXARDA™ API v3 - Search](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Search) (Work In Progress)
 * [NEXARDA™ API v3 - Find Product](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Find-Product)
 
 <ins>**Data Feeds & Lists**</ins>
@@ -25,6 +26,7 @@ Here is a list of all available endpoints you can use.
 * [NEXARDA™ API v3 - Product Embed](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Embed)
 * [NEXARDA™ API v3 - Product Details](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Details)
 * [NEXARDA™ API v3 - Product Prices](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Prices)
+* [NEXARDA™ API v3 - Retailer Catalog](#) (Documentation Coming Soon)
 
 <ins>**Users**</ins>
 
