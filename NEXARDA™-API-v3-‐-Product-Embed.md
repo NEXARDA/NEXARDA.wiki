@@ -10,6 +10,7 @@
 | **Response Formats:** | `HTML` `JAVASCRIPT` |
 | **API Restrictions:** | 🌎 Public (No API Key Required) |
 | **CORS Supported:** | ❌ No |
+| **Special Notes:** | There are other button design variants - please see the "Embed & Share" option on the product page for a full list, but you'll need to create the button image and hyperlink manually. |
 
 # Try It Yourself
 
