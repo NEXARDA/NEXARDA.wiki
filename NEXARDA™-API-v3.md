@@ -10,7 +10,7 @@ Here is a list of all available endpoints you can use.
 * [Product Search](#product-search)
 * [Product Details](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Details)
 * [Product Prices](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Prices)
-* [Random Product Image](#random-product-image)
+* [Random Image](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Random-Image)
 * [Product Feed](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Product-Feed)
 * [User Avatar](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Avatar)
 * [User Details](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-User-Details)
@@ -90,19 +90,6 @@ Here is a list of query strings you can use with this endpoint:
 * `currency` - Show prices in a specific currency (allowed values: GBP, EUR, USD).
 * `output` - Returns the response in a specific format (allowed values: json, html).
 * `page` - Jump to a specific page number (has no effect when `type` is set to "summary").
-
-## Random Product Image
-**Endpoint URL:** <a href="https://www.nexarda.com/api/v3/random-image" target="_blank">https://www.nexarda.com/api/v3/random-image</a> — `GET`<br>
-**Endpoint Description:** Displays a random NEXARDA™ product image and redirects to a compressed version of the image.
-
-**Example Usage:** I want to display a random video game hero banner image on my website.<br>
-**Example Request:** <a href="https://www.nexarda.com/api/v3/random-image?type=game.banner" target="_blank">https://www.nexarda.com/api/v3/random-image?type=game.banner</a><br>
-
-<a href="https://www.postman.com/nexarda/nexarda-public-api-examples/request/5ahk7ww" title="Run in Postman" target="_blank"><img src="https://imgcdn1.nexarda.com/main/static/extra/api-postman-button.png" alt="Run in Postman"></a>
-
-**Query Strings:** You can also use query strings to modify the response or add additional search criteria.<br>
-Here is a list of query strings you can use with this endpoint:
-* `type` - Display a specific type of product image (allowed values: game.banner, game.cover).
 
 ## Product Embed
 **Endpoint URL:** <a href="https://www.nexarda.com/api/v3/embed" target="_blank">https://www.nexarda.com/api/v3/embed</a> — `GET`<br>
