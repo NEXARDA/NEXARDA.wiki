@@ -9,7 +9,7 @@ Here is a list of all available endpoints you can use.
 * [NEXARDA™ API v3 - Website Status](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Website-Status)
 * [NEXARDA™ API v3 - Taxonomies](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Taxonomies)
 * [NEXARDA™ API v3 - Random Image](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Random-Image)
-* [NEXARDA™ API v3 - Redirect](#) (Documentation Coming Soon)
+* [NEXARDA™ API v3 - Redirect](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Redirect)
 
 <ins>**Search & Discovery**</ins>
 
