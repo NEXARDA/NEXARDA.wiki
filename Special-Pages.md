@@ -14,9 +14,10 @@ On the NEXARDA™ platform there are special pages you should be aware of. Here 
 
 ### <ins>Shortlink URLs</ins>
 
-* https://nexarda.co/
-* https://nexarda.co/login
-* https://nexarda.co/join
+* Home - https://nexarda.co/
+* Login - https://nexarda.co/login
+* Register - https://nexarda.co/join
+* Giveaway - https://nexarda.co/win
 
 ### <ins>Shortlink URLs - Dynamic</ins>
 
