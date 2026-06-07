@@ -13,7 +13,7 @@ Here is a list of all available endpoints you can use.
 
 ### <ins>Search & Discovery</ins>
 
-* [NEXARDA™ API v3 - Search](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Search) (Work In Progress)
+* [NEXARDA™ API v3 - Search](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Search)
 * [NEXARDA™ API v3 - Find Product](https://github.com/NEXARDA/NEXARDA/wiki/NEXARDA%E2%84%A2-API-v3-%E2%80%90-Find-Product)
 
 ### <ins>Data Feeds & Lists</ins>
