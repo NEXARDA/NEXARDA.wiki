@@ -113,12 +113,11 @@ This is an example response from the provided example request. The actual respon
 
 Each response will return a JSON `code` value of one of the following:
 
-* ✅ `results_returned` - The prices for the video game or bundle product were returned without issues.
-* ✅ `summary_results_returned` - The prices for the console or gaming gear product were returned without issues.
-user_game_ideas_returned
-* ❌ `no_results_found` - The type of product filter specified is invalid.
-* ❌ `user_game_ideas_not_enough_followed_games` - The video game or bundle with the given id was not found.
-* ❌ `user_game_ideas_sign_in_required` - The console or gaming gear with the given id was not found.
-* ❌ `user_game_ideas_sign_in_required` - The console or gaming gear with the given id was not found.
-* ❌ `user_game_ideas_sign_in_required` - The console or gaming gear with the given id was not found.
-* ❌ `user_game_ideas_sign_in_required` - The console or gaming gear with the given id was not found.
+* ✅ `results_returned` - The search results (for a specific type) were returned without issues.
+* ✅ `summary_results_returned` - The search results (for a summary search) were returned without issues.
+* ✅ `user_game_ideas_returned` - The list of user suggested video games were returned without issues.
+* ❌ `invalid_type` - The type of search provided was invalid.
+* ❌ `search_term_invalid_length` - The search term provided was an invalid length - it must be between 0 and 250 characters.
+* ❌ `no_results_found` - No search results were found with the given filters and/or search term.
+* ❌ `user_game_ideas_not_enough_followed_games` - The current user must follow more video games to get suggestions.
+* ❌ `user_game_ideas_sign_in_required` - The current user must be signed in to use this feature.
