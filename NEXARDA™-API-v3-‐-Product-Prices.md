@@ -62,6 +62,7 @@ This is an example response from the provided example request. The actual respon
                 "edition": "Standard Edition",
                 "edition_full": "Standard Edition FOR:WINDOWS",
                 "region": "Global",
+                "platform": "Steam",
                 "available": false,
                 "price": -99,
                 "discount": 0,
