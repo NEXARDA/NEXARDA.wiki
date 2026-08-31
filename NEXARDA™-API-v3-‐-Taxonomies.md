@@ -52,4 +52,5 @@ Each response will return a JSON `code` value of one of the following:
 
 * ✅ `game_genres_listed` - The list of game genres were returned without issues.
 * ✅ `game_features_listed` - The list of game features were returned without issues.
+* ✅ `game_age_ratings_listed` - The list of game age ratings were returned without issues.
 * ❌ `invalid_type` - The type of taxonomy filter specified is invalid.
