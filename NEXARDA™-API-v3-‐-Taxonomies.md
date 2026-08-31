@@ -24,7 +24,7 @@ This is an example response from the provided example request. The actual respon
 
 ```jsonc
 {
-    "success": false,
+    "success": true,
     "code": "game_features_listed",
     "message": "Here is a list of all video game features.",
     "features": [
