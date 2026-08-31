@@ -35,8 +35,6 @@ This is an example response from the provided example request. The actual respon
             "alt_names": [
                 "Trophies"
             ],
-            "is_featured": false,
-            "display_order": 0,
             "mapping_steam": [
                 "Steam Achievements"
             ]
