@@ -4,8 +4,8 @@
 | -------------: | :------------- |
 | **Endpoint Description:** | Fetches a list of taxonomies of a specific type used by the NEXARDA™ platform. |
 | **Endpoint URL:** | <a href="https://www.nexarda.com/api/v3/taxonomies" target="_blank">https://www.nexarda.com/api/v3/taxonomies</a> |
-| **Example Usage:** | I want to fetch all the video game genres used on the NEXARDA™ platform. |
-| **Example Request:** | <a href="https://www.nexarda.com/api/v3/taxonomies?type=game_genres" target="_blank">https://www.nexarda.com/api/v3/taxonomies?type=game_genres</a> |
+| **Example Usage:** | I want to fetch all the video game features used on the NEXARDA™ platform. |
+| **Example Request:** | <a href="https://www.nexarda.com/api/v3/taxonomies?type=game_features" target="_blank">https://www.nexarda.com/api/v3/taxonomies?type=game_features</a> |
 | **Request Methods:** | `GET` |
 | **Response Formats:** | `JSON` |
 | **API Restrictions:** | 🌎 Public (No API Key Required) |
@@ -25,13 +25,21 @@ This is an example response from the provided example request. The actual respon
 ```jsonc
 {
     "success": false,
-    "code": "game_genres_listed", //See below for possible codes.
-    "message": "Here is a list of all video game genres and tags.",
-    "genres": [
+    "code": "game_features_listed",
+    "message": "Here is a list of all video game features.",
+    "features": [
         {
-            "id": "2D",
-            "name": "2D",
-            "slug": "2d"
+            "id": 7,
+            "name": "Achievements",
+            "icon": "fas fa-trophy",
+            "alt_names": [
+                "Trophies"
+            ],
+            "is_featured": false,
+            "display_order": 0,
+            "mapping_steam": [
+                "Steam Achievements"
+            ]
         },
         //This list will continue...
     ]
