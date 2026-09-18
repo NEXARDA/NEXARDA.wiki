@@ -52,10 +52,10 @@ This is an example response from the provided example request. The actual respon
         ],
         "list": [
             {
-                "url": "https://nexarda.co/plg/60967?currency=GBP",
+                "url": "https://nexarda.co/plg/651?currency=USD",
                 "store": {
-                    "name": "ShopTo",
-                    "image": "https://imgcdn1.nexarda.com/main/static/game-stores/shopto.png",
+                    "name": "GamersGate",
+                    "image": "https://imgcdn1.nexarda.com/main/static/game-stores/gamersgate.png",
                     "type": "Official Store",
                     "official": true
                 },
@@ -63,15 +63,15 @@ This is an example response from the provided example request. The actual respon
                 "edition_full": "Standard Edition FOR:WINDOWS",
                 "region": "Global",
                 "platform": "Steam",
-                "available": false,
-                "price": -99,
+                "available": true,
+                "price": 35.59,
                 "discount": 0,
                 "coupon": {
-                    "available": false,
-                    "discount": 0,
-                    "code": "",
-                    "price_without": -99,
-                    "terms": "No information provided."
+                    "available": true,
+                    "discount": 11,
+                    "code": "NEXARDA",
+                    "price_without": 39.99,
+                    "terms": "Should work on everything (only works at cart with 1 item max)."
                 }
             },
             //This list will continue...
@@ -89,3 +89,10 @@ Each response will return a JSON `code` value of one of the following:
 * ❌ `invalid_type` - The type of product filter specified is invalid.
 * ❌ `game_not_found` - The video game or bundle with the given id was not found.
 * ❌ `console_not_found` - The console or gaming gear with the given id was not found.
+
+# Pricing Information
+
+For all purchase link prices displayed, you should know the following negative values:
+
+* `-99` - Means price is unavailable (or unknown).
+* `-1` - Means product is out of stock.
