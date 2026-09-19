@@ -29,18 +29,53 @@ This is an example response from the provided example request. The actual respon
     "message": "Video games and bundles feed built successfully with 3,381 items.",
     "items": [
         {
-            "id": 3769,
-            "name": "007 First Light",
-            "slug": "/games/007-first-light-(3769)",
+            "id": 2895,
+            "type": "game",
+            "name": "Like a Dragon Gaiden: The Man Who Erased His Name",
+            "cover": "https://imgcdn1.nexarda.com/uploads/-/2025/1764621291-4cea67855e38a5c0597b24a9d3b40eeb937b95dd5074c4e43d67126056ca809d.png",
+            "banner": "https://imgcdn1.nexarda.com/uploads/-/2025/1764621291-992063c8f0b04d5712933616fa77a50acf5348aea8e8a2fac3ad5137cc26c7de.png",
+            "release_date": 1699488000,
+            "short_description": "ERASE YOUR PAST TO PROTECT YOUR FUTURE Once a legendary yakuza, Kazuma Kiryu faked his own death and abandoned his name for the sake of protecting his family. Now, he is thrust into conflict by a mysterious figure attempting to drive him out of hiding.",
+            "early_access": false,
+            "screenshots": [],
+            "website": "https://gaiden.sega.com/",
+            "wiki": "https://yakuza.fandom.com/wiki/Like_a_Dragon_Gaiden:_The_Man_Who_Erased_His_Name",
+            "discord": "",
+            "franchises": [
+                {
+                    "id": 282,
+                    "name": "Yakuza",
+                    "slug": "/franchises/yakuza-(282)"
+                }
+            ],
+            "developers": [
+                {
+                    "id": 787,
+                    "name": "RGG Studio",
+                    "slug": "/studios/rgg-studio-(787)"
+                }
+            ],
+            "publishers": [
+                {
+                    "id": 9,
+                    "name": "SEGA Corporation",
+                    "slug": "/studios/sega-corporation-(9)"
+                }
+            ],
+            "slug": "/games/like-a-dragon-gaiden-the-man-who-erased-his-name-(2895)",
             "prices": {
-                "GBP": 38.04,
-                "EUR": 42.5,
-                "USD": 50.63
+                "GBP": 3.15,
+                "EUR": 3.59,
+                "USD": 4.21
             },
             "discounts": {
-                "GBP": 13,
-                "EUR": 13,
-                "USD": 13
+                "GBP": 78,
+                "EUR": 78,
+                "USD": 78
+            },
+            "external_skus": {
+                "steam": 2375550,
+                "opencritic": 15800
             }
         },
         //This list will continue...
@@ -54,4 +89,10 @@ Each response will return a JSON `code` value of one of the following:
 
 * ✅ `games_feed_built` - The video games & bundles data feed was returned without issues.
 * ✅ `consoles_feed_built` - The consoles & gaming gear data feed was returned without issues.
-* ❌ `invalid_api_key` - Please provide your API key or contact us for one.
+* ❌ `forbidden` - Please provide your API key or contact us for one.
+
+# Pricing Information
+
+For all product prices displayed, you should know the following negative values:
+
+* `-1` - Means product is unavailable.
