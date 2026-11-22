@@ -19,4 +19,18 @@ In terms of rate limits there are no request limits applied, however if we feel 
 Results in some API endpoints can appear on multiple pages, so you will need to loop through each page until you find the item you want. You can use the "page" query string e.g. `?page=3` in the URL to specify a page number. In the JSON response you will see the amount of pages returned. You cannot specify the amount of results per page as this is controlled by us.
 
 # Commercial Licence
-If you're building an app and want to integrate our data directly via custom API endpoints, or plan to use your own affiliate links, you will need a Commercial API Licence - please get in touch <a href="mailto:devteam@nexarda.com">via email</a>. This is a paid option, with a fixed monthly price (£15.00 GBP) that unlocks exclusive rights like the ability to use your own affiliate links, and get direct technical API help from our developers.
+If you're building an app/website and want to integrate our data directly via custom API endpoints, or plan to use your own affiliate links, you will need a Commercial API Licence - please get in touch <a href="mailto:devteam@nexarda.com">via email</a> with a request outlining your requirements. This is a paid option, where we invoice you via PayPal, with a fixed monthly price (£15.00 GBP) that unlocks exclusive perks.
+
+# API Pricing Tiers
+Here is a table outlining the different perks for each tier.
+
+| Feature | Free (No API Key) | Free (With API Key) | Commercial API Licence | 
+| :-------------- | :-------------: | :-------------: | :-------------: |
+| Access to basic endpoints | ✅ | ✅ | ✅ |
+| Unlimited API calls | ✅ | ✅ | ✅ |
+| Embed widgets & full customisability | ✅ | ✅ | ✅ |
+| Monitor usage & attach to a user account | — | ✅ | ✅ |
+| Data feeds endpoint access | — | ✅ | ✅ |
+| Your own custom API endpoints | — | — | ✅ |
+| Use your own affiliate links | — | — | ✅ |
+| One-on-one direct technical API help | — | — | ✅ |
